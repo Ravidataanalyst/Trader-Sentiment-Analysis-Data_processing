@@ -1,0 +1,2 @@
+# This file ensures the data directory is tracked by git
+# Place your CSV files (historical_data.csv and fear_greed_index.csv) in this directory
